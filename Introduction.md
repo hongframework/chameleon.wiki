@@ -42,3 +42,8 @@
  * 角色维护方式：a. 系统录入
  * 数据单元方式：a. 规则分配  b. 管理录入 a.混合模式
 
+#### 权限加载方式
+![](https://github.com/hongframework/wiki-images/blob/master/hframework-technology-framework-2.png?raw=true)
+* 用户：根据登录信息进行加载用户
+* 数据单元： 根据用户的授权链进行数据单元授权信息收集
+* 功能单元：根据用户的授权链进行功能单元授权信息收集
