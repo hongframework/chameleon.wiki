@@ -1,0 +1,16 @@
+ 这里以window启动chameleon为例
+## 开始之前
+ * 安装java环境：jdk1.7及以上版本，配置有JAVA_HOME与path保证javac，java命令可用
+ * 安装maven：maven3.0.0及以上版本，配置环境变量保证mvn命令可用
+ * 新建一个mysql库：本地或远程准备一个可读写的mysql url地址，例如：jdbc:mysql://localhost:3306/chameleon
+ * java IDE（可选）： 我这里使用的是IntelliJ IDEA，如果仅想简单使用，可不用IDE
+
+## 下载
+* 压缩包下载：点击[这里](https://github.com/hongframework/chameleon/releases)，选择最新release版本进行下载
+* git下载：通过git进行源码下载，https://github.com/hongframework/chameleon.git 
+* 修改chameleon数据库地址：extension/src/main/filters/dev.properties，例如：  
+        `jdbc.url=jdbc:mysql://localhost:3306/chameleon`  
+        `dbc.user=root`  
+        `jdbc.password=`  
+## 启动
+双击[/build/startup.bat](https://github.com/hongframework/chameleon/build/startup.bat)进行启动
