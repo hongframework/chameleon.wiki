@@ -16,7 +16,7 @@
 ######1. 启动
 * 脚本启动： 双击[/build/startup.bat](https://github.com/hongframework/chameleon/tree/master/build/startup.bat)
 * IDE中启动： 在IDE中对com.hframework.deployer.webcontaner.HFrameworkBootstrap.java main方法启动
-######2. 登录
+######2. 登录  
 默认账号: admin  
 默认密码: admin  
 
