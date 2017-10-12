@@ -13,4 +13,4 @@
         `dbc.user=root`  
         `jdbc.password=`  
 ## 启动
-双击[/build/startup.bat](https://github.com/hongframework/chameleon/build/startup.bat)进行启动
+双击[/build/startup.bat](https://github.com/hongframework/chameleon/tree/master/build/startup.bat)进行启动
