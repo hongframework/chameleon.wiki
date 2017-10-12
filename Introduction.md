@@ -16,4 +16,9 @@
 定位： 配置化开发CMS系统  
 
 ## 工作原理
-
+![](https://github.com/hongframework/wiki-images/blob/master/chameleon-technology-framework-1.png?raw=true)
+* 配置： 通过chameleon管理界面进行目标项目的配置，配置详见《》，配置信息持久化到对应的配置库
+* 同步DDL/DML：当配置结束后，将对应配置转化为DDL，DML语句在目标DB中执行
+* code generate: 当配置结束后，将对应配置转化为满足hframework框架规范的基础代码至对应代码库中
+* command invoke: 通过调用代码库中对应build脚本进行目标项目的构建发布  
+（注：command invoke 需要依赖本地有jdk1.7+, maven环境信息，详见《》）
