@@ -1,6 +1,6 @@
 * [Home](https://github.com/hongframework/chameleon/wiki/Home)
 * [Introduction](https://github.com/hongframework/chameleon/wiki/Introduction)
-* 
+* [QuickStart](https://github.com/hongframework/chameleon/wiki/QuickStart)
 * [AdminGuide](https://github.com/hongframework/chameleon/wiki/AdminGuide)
     * [基础配置](https://github.com/hongframework/chameleon/wiki/AdminGuide#%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE)
         * [项目配置](https://github.com/hongframework/chameleon/wiki/AdminGuide#%E9%A1%B9%E7%9B%AE%E9%85%8D%E7%BD%AE)
