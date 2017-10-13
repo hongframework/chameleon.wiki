@@ -1,41 +1,41 @@
 * [Home](https://github.com/hongframework/chameleon/wiki/Home)
 * [Introduction](https://github.com/hongframework/chameleon/wiki/Introduction)
-* [QuickStart](https://github.com/hongframework/chameleon/wiki/QuickStart)
+* 
 * [AdminGuide](https://github.com/hongframework/chameleon/wiki/AdminGuide)
-    * 基础配置
-        * 项目配置
-        * 实体配置
-            * 常规配置
-            * 一键式配置
-            * 反向工程
-        * 数据集配置
-            * 默认配置
-            * 常规配置
-        * 枚举管理
-        * 项目设置
+    * [基础配置](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+        * [项目配置](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+        * [实体配置](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+            * [常规配置](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+            * [一键式配置](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+            * [反向工程](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+        * [数据集配置](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+            * [默认配置](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+            * [常规配置](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+        * [枚举管理](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+        * [项目设置](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
 
-    * 高级配置
-        * 云模板
-            * 项目模板
-            * 页面模板
-            * 组件模板
-        * 智能库
-            * 单词库
-            * 通用属性库
-        * 高级配置
-            * 数据集助手
-            * 实体规则配置
-    * 生成
-        * DB变更
-        * 代码生成
-        * 页面生成
-        * 菜单生成
+    * [高级配置](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+        * [云模板](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+            * [项目模板](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+            * [页面模板](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+            * [组件模板](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+        * [智能库](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+            * [单词库](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+            * [通用属性库](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+        * [高级配置](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+            * [数据集助手](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+            * [实体规则配置](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+    * [生成](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+        * [DB变更](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+        * [代码生成](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+        * [页面生成](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+        * [菜单生成](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
 
-    * 部署
+    * [部署](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
 
-    * 权限管理
-        * 组织管理
-        * 菜单管理
-        * 角色管理
-        * 用户管理
+    * [权限管理](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+        * [组织管理](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+        * [菜单管理](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+        * [角色管理](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
+        * [用户管理](https://github.com/hongframework/chameleon/wiki/AdminGuide#)
 * [FAQ](https://github.com/hongframework/chameleon/wiki/FAQ)
