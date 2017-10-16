@@ -11,7 +11,9 @@
 * 修改chameleon数据库地址：extension/src/main/filters/dev.properties，例如：  
         `jdbc.url=jdbc:mysql://localhost:3306/chameleon`  
         `dbc.user=root`  
-        `jdbc.password=`  
+        `jdbc.password=`
+* 修改目标项目生成路径：extension/src/main/resources/hframe.properties，例如：  
+        `target_project_base_path=D\:/my_workspace/`
 ## 启动与配置  
 ##### 1. 启动
 * 脚本启动： 双击[/build/startup.bat](https://github.com/hongframework/chameleon/tree/master/build/startup.bat)
