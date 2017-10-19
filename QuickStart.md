@@ -37,7 +37,7 @@
     11. 菜单生成
     12. 项目启动  
 
-    [chameleon入门教程（配置）](http://v.youku.com/v_show/id_XMzA5NTg0OTc4NA==.html?spm=a2h3j.8428770.3416059.1)
+[chameleon入门教程（配置）](http://v.youku.com/v_show/id_XMzA5NTg0OTc4NA==.html?spm=a2h3j.8428770.3416059.1)
 
 ##### 4. 启动
 
