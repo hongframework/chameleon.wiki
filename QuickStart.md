@@ -37,7 +37,7 @@
     11. 菜单生成
     12. 项目启动  
 
-[入门教程（配置）](http://v.youku.com/v_show/id_XMzA5NTg0OTc4NA==.html?spm=a2h3j.8428770.3416059.1)
+[这里是配置视频](http://v.youku.com/v_show/id_XMzA5NTg0OTc4NA==.html?spm=a2h3j.8428770.3416059.1)
 
 ##### 4. 启动
 ###### 启动：  
@@ -45,4 +45,4 @@
 ###### 启动后：
 ![启动中](https://github.com/hongframework/wiki-images/blob/master/operate/%E5%8F%91%E5%B8%83%E5%90%AF%E5%8A%A8%E4%B8%AD.png)
 ##### 5. 验证
-   [入门教程（验证）](http://v.youku.com/v_show/id_XMzA5NTg2MzIzNg==.html?spm=a2h3j.8428770.3416059.1)
+   [这里是校验视频](http://v.youku.com/v_show/id_XMzA5NTg2MzIzNg==.html?spm=a2h3j.8428770.3416059.1)
