@@ -36,8 +36,9 @@
     10. 页面生成
     11. 菜单生成
     12. 项目启动
-    这里是视频连接地址
+    [chameleon入门教程（配置）](http://v.youku.com/v_show/id_XMzA5NTg0OTc4NA==.html?spm=a2h3j.8428770.3416059.1)
 
 ##### 4. 启动
 
 ##### 5. 验证
+   [chameleon入门教程（验证）](http://v.youku.com/v_show/id_XMzA5NTg2MzIzNg==.html?spm=a2h3j.8428770.3416059.1)
